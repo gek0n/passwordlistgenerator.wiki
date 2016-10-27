@@ -1,6 +1,6 @@
 ##Introdatcion
-[[Start usage]]
+* [[Start usage]]
 
 ##Commands
-[[Substitution]]
-[[Combination]]
+* [[Substitution]]
+* [[Combination]]
