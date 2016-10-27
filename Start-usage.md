@@ -1,4 +1,3 @@
-# Start usage PasswordListGenerator
 
 The PasswordListGenerator designed for help in **dictionary-based bruteforce attack**. It can generate list of possible passwords from list of keywords, so that you don't need do it manually.
 
