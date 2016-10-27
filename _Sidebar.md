@@ -1,4 +1,4 @@
-##Introdatcion
+##Introdutcion
 * [[Start usage]]
 
 ##Commands
