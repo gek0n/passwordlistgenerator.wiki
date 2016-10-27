@@ -1,3 +1,0 @@
-* [Start usage]()
-* [Substitution]()
-* [Combination]()
