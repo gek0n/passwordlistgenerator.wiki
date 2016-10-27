@@ -3,4 +3,4 @@
 
 **Commands**
 * [Substitution]()
-* [Combination]()
+* [Combination](https://github.com/gek0n/passwordlistgenerator/wiki/Combination)
