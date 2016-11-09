@@ -8,7 +8,33 @@ If you want to see additional help: `PasswordListGenerator.exe help subs`
 ##Options
 
 ###Change input
+There are three ways to input source data in the program.
+* [Specify source word from console](#specify-source-word-from-console);
+* [Use interactive input](#use-interactive-input);
+* [Use command line pipe](#use-command-line-pipe).
 
+Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/dev/PasswordListGenerator/demo/substitutions_demo).
+
+####Specify source word from console
+This form of use is the best choice when you need get substitutions only for one or several words.
+
+`PasswordListGenerator.exe subs [options] SOURCE_WORD`
+
+You will see all possible substitutions for source word `SOURCE_WORD` in console. If source word will contains symbols there are not present in the dictionary, error message and usage text will appear on the screen.
+
+####Use interactive input
+This form of use is the best choice when you need get substitutions for many different words, or if user will specify words at runtime.
+
+`PasswordListGenerator.exe subs [options] -i`
+
+After enter this command you will be able to enter source words one by one. After typing the source word press `Enter` and you will see all possible substitutions for this word, and you can enter next source word. When you will end just press `Enter` without specifying source word and the program will terminate. If you enter word with symbols not presented in the dictionary, error appears on the screen, but you will be able to continue input.
+
+####Use command line pipe
+This form of use is the best choice when you need get substitutions for big list of source words.
+
+`type file_with_list_of_source_words.txt | PasswordListGenerator.exe subs [options] -i`
+
+After this command will be entered, substitutions for every word in `file_with_list_of_source_words.txt` file will appear on the screen. If any of words will contains symbols not presented in the dictionary, error will appear after current source word, but substitutions will go on for all other words.
 
 ###Change output
 
