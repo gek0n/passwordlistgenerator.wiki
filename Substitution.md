@@ -80,7 +80,7 @@ If you want input word in some not `UTF-8` encoding, you need to specify `--in-e
 
 `PasswordListGenerator.exe subs --in-encoding="cp1251" input_word`
 
-Default encoding for input and output is `UTF-8`.
+Default encoding for input and output is `UTF-8`. Also, you can find list of available encodings on [.NET System.Text.Encoding documentation](https://msdn.microsoft.com/ru-ru/library/system.text.encoding(v=vs.110).aspx).
 
 ###Verbose
 If you want to see more information about substitutions, you must specify `-v` or `--verbose` option.
