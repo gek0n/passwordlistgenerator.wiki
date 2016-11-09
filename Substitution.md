@@ -19,6 +19,8 @@ without caring about letter case.
 
 `PasswordListGenerator.exe subs --ignore-case iNpuT_wOrD`
 
+In case if there was specified dictionary (see [section](#dictionary-structure)) with both lowercase and uppercase letters, then `--ignore-case` option will convert word in **uppercase**.
+
 ###Dictionary structure
 ```
 {
