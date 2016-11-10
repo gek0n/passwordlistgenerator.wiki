@@ -8,7 +8,7 @@ If you want to see additional help: `PasswordListGenerator.exe help subs`
 ##Options
 
 ###Change input
-There are three ways to input source data in the program.
+There are three ways to input source data in the program:
 * [Specify source word from console](#specify-source-word-from-console);
 * [Use interactive input](#use-interactive-input);
 * [Use command line pipe](#use-command-line-pipe).
@@ -37,7 +37,23 @@ This form of use is the best choice when you need get substitutions for big list
 After this command will be entered, substitutions for every word in `file_with_list_of_source_words.txt` file will appear on the screen. If any of words will contains symbols not presented in the dictionary, error will appear after current source word, but substitutions will go on for all other words.
 
 ###Change output
+There are two ways to get output substitutions from the program:
+* [Specify output file as option](#specify-output-file-as-option)
+* [Redirect output to file](#redirect-output-to-file)
 
+####Specify output file as option
+For specifying output file you need designate `-o` or `--out-file` option with `filename` argument.
+
+`PasswordListGenerator.exe subs [options] SOURCE_WORD -o output_filename`
+
+After the program is executed, all substitutions can de found in `output_filename`. If any word can't be processed, error will appear in output file.
+
+####Redirect output to file
+You can also just redirect program output into any file by console command `>` or `>>`.
+
+`PasswordListGenerator.exe subs [options] SOURCE_WORD > output_filename`
+
+After the program is executed, all substitutions can de found in `output_filename`. If any word can't be processed, error will appear in output file.
 
 ###Ignore case
 Default dictionary specifies only capital case english letters. If you want use default dictionary (or you own dictionary without lowercase symbols) you must specify `--ignore-case` option. Then every symbol in your source word will be replaced
