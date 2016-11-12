@@ -41,6 +41,8 @@ There are two ways to get output substitutions from the program:
 * [Specify output file as option](#specify-output-file-as-option)
 * [Redirect output to file](#redirect-output-to-file)
 
+Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/dev/PasswordListGenerator/demo/substitutions_demo).
+
 ####Specify output file as option
 For specifying output file you need designate `-o` or `--out-file` option with `filename` argument.
 
