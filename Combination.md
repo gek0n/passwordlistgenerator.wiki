@@ -38,7 +38,7 @@ You can also just redirect program output into any file by console command > or 
 After the program is executed, all combinations can de found in `output_filename.txt`.
 
 ###Repetitions
-Every combination of source words can consist of [max number elements](#change-maximum length of elements). By default all combinations does not contain repeated words. But you can specify `-r` or `--repetition` option to allow program compute combinations with repetitions.
+Every combination of source words can consist of [max number elements](#change-maximum-length-of-elements). By default all combinations does not contain repeated words. But you can specify `-r` or `--repetition` option to allow program compute combinations with repetitions.
 
 `PasswordListGenerator.exe comb -i input_file.txt -r`
 
