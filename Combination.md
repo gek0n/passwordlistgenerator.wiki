@@ -6,8 +6,10 @@ To see the usage: `PasswordListGenerator.exe comb`
 If you want to see additional help: `PasswordListGenerator.exe help comb`
 
 ##Options
+There are few options for tuning combination module for your purposes.
 
 ###Input file
+The option `-i` or `--in-file` is required option. It's mean, the combination module will not start until this option is not specifyied.  
 Input file must contains keywords one per line. Keywords can contains any utf-8 (or [another coding](#specify-encoding)) symbols.  
 It's only one possible method to provide list of keywords in the program: specifying file use `-i` or `--in-file` options.
 
@@ -23,10 +25,21 @@ There are two ways to get output substitutions from the program:
 Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/dev/PasswordListGenerator/demo/combinations_demo).
 
 ####Specify output file as option
+If you want get output combinations in file, you can specify filename by using `-o` or `--out-file`.
+
+`PasswordListGenerator.exe comb -i input_file.txt -o output_file.txt`
+
+After the program is executed, all combinations can de found in `output_filename.txt`.
 
 ####Redirect output to file
+You can also just redirect program output into any file by console command > or >>.
+
+`PasswordListGenerator.exe comb -i input_file.txt >> output_filename`
+
+After the program is executed, all combinations can de found in `output_filename.txt`.
 
 ###Repetitions
+
 
 ###Change maximum length of elements
 
