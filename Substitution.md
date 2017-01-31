@@ -13,7 +13,7 @@ There are three ways to input source data in the program:
 * [Use interactive input](#use-interactive-input);
 * [Use command line pipe](#use-command-line-pipe).
 
-Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/dev/PasswordListGenerator/demo/substitutions_demo).
+Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/demo/substitutions_demo).
 
 ####Specify source word from console
 This form of use is the best choice when you need get substitutions only for one or several words.
@@ -41,7 +41,7 @@ There are two ways to get output substitutions from the program:
 * [Specify output file as option](#specify-output-file-as-option)
 * [Redirect output to file](#redirect-output-to-file)
 
-Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/dev/PasswordListGenerator/demo/substitutions_demo).
+Also you can see demonstration examples in [demo folder](https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/demo/substitutions_demo).
 
 ####Specify output file as option
 For specifying output file you need designate `-o` or `--out-file` option with `filename` argument.
