@@ -86,7 +86,7 @@ In case if there was specified dictionary (see [section](#dictionary-structure))
 ```
 The file's fields filled with in accordance with the *JSON Standart*.
 
-You can find default dictionary for example in [EnglishLeetDict.json] (https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/PasswordListGenerator/Resources/EnglishLeetDict.json) file.
+You can find default dictionary for example in [EnglishLeetDict.json](https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/PasswordListGenerator/Resources/EnglishLeetDict.json) file.
 
 You can named methods of dictionary as you want, and you can replace any ASCII characters with any string. Number of methods or symbols is undefined.
 
@@ -97,7 +97,7 @@ After create the file, you must specify new dictionary using `-d` or `--dict` op
 
 `PasswordListGenerator.exe subs -d new_dict.json input_word`
 
-[EnglishLeetDict.json] (https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/PasswordListGenerator/Resources/EnglishLeetDict.json) json file is default dictionary for substitutions.
+[EnglishLeetDict.json](https://github.com/gek0n/passwordlistgenerator/tree/master/PasswordListGenerator/PasswordListGenerator/Resources/EnglishLeetDict.json) json file is default dictionary for substitutions.
 
 ### Choice the method
 If you want specify substitution method, you need specify new dictionary or use default (see [section](#dictionary-structure)). After that you need choice a method specified in the dictionary (see [section](#dictionary-structure)).
